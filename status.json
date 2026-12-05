@@ -1,0 +1,114 @@
+{
+  "builtAt": "2026-12-05T15:58:01.938Z",
+  "monitors": [
+    {
+      "key": "shopify",
+      "label": "Shopify shops",
+      "intervalMin": 5,
+      "domain": null,
+      "paused": null,
+      "lastRun": null,
+      "lastError": "unreadable state file: Expected double-quoted property name in JSON at position 16771780 (line 611793 column 3)",
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "jomashop",
+      "label": "Jomashop",
+      "intervalMin": 20,
+      "domain": "jomashop.com",
+      "paused": "Jomashop is down.",
+      "lastRun": "2026-09-22T18:49:56.952Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "beautyliv",
+      "label": "BeautyLIV",
+      "intervalMin": 20,
+      "domain": "beautyliv.com",
+      "paused": null,
+      "lastRun": null,
+      "lastError": "unreadable state file: Unexpected end of JSON input",
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "maxaroma",
+      "label": "MaxAroma",
+      "intervalMin": 90,
+      "domain": "maxaroma.com",
+      "paused": null,
+      "lastRun": "2026-12-03T17:22:42.734Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "fragrancenet",
+      "label": "FragranceNet",
+      "intervalMin": 240,
+      "domain": "fragrancenet.com",
+      "paused": null,
+      "lastRun": "2026-12-02T22:14:06.010Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "edp",
+      "label": "eDiscount Perfumes",
+      "intervalMin": 20,
+      "domain": "ediscountperfumes.com",
+      "paused": null,
+      "lastRun": "2026-12-05T15:58:01.876Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "fragranceshop",
+      "label": "FragranceShop",
+      "intervalMin": 20,
+      "domain": "fragranceshop.com",
+      "paused": null,
+      "lastRun": null,
+      "lastError": "unreadable state file: Unexpected end of JSON input",
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "ecosmetics",
+      "label": "eCosmetics",
+      "intervalMin": 60,
+      "domain": "ecosmetics.com",
+      "paused": "eCosmetics is down.",
+      "lastRun": "2026-11-11T14:25:47.220Z",
+      "lastError": "ecos simple page 1: status 404",
+      "lastErrorAt": "2026-11-13T01:39:17.492Z",
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "shop:venbafragrance.com",
+      "label": "Venba Fragrance",
+      "intervalMin": 5,
+      "domain": "venbafragrance.com",
+      "paused": "Venba Fragrance is down.",
+      "lastRun": null,
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    }
+  ],
+  "maintenance": null
+}
