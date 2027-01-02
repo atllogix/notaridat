@@ -1,0 +1,114 @@
+{
+  "builtAt": "2027-01-02T16:28:17.677Z",
+  "monitors": [
+    {
+      "key": "shopify",
+      "label": "Shopify shops",
+      "intervalMin": 5,
+      "domain": null,
+      "paused": null,
+      "lastRun": "2027-01-02T16:28:16.733Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": "1 shop(s) skipping: luckyscent.com for 11m (read 2813 product(s) but not the whole catalogue, and a partial list saved as state reappears as a flood of fake New Arrivals next cycle.)",
+      "skipSince": "2027-01-02T16:17:34.208Z"
+    },
+    {
+      "key": "jomashop",
+      "label": "Jomashop",
+      "intervalMin": 20,
+      "domain": "jomashop.com",
+      "paused": "Jomashop is down.",
+      "lastRun": "2026-09-22T18:49:56.952Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "beautyliv",
+      "label": "BeautyLIV",
+      "intervalMin": 20,
+      "domain": "beautyliv.com",
+      "paused": null,
+      "lastRun": "2027-01-02T16:14:12.159Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "maxaroma",
+      "label": "MaxAroma",
+      "intervalMin": 90,
+      "domain": "maxaroma.com",
+      "paused": null,
+      "lastRun": "2026-12-22T16:47:08.972Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "fragrancenet",
+      "label": "FragranceNet",
+      "intervalMin": 240,
+      "domain": "fragrancenet.com",
+      "paused": null,
+      "lastRun": "2026-12-22T12:19:01.872Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "edp",
+      "label": "eDiscount Perfumes",
+      "intervalMin": 20,
+      "domain": "ediscountperfumes.com",
+      "paused": null,
+      "lastRun": "2027-01-02T16:19:27.305Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "fragranceshop",
+      "label": "FragranceShop",
+      "intervalMin": 20,
+      "domain": "fragranceshop.com",
+      "paused": null,
+      "lastRun": "2026-12-29T19:24:26.625Z",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": "[fshop] fshop variations page 25: curl: Command failed: curl -sS --compressed --max-time 45 -A Mozilla/5.0 (fragrance-monitor bot) -H Accept: application/json -D - https://www.fragranceshop.com/wp-json/wc/store/v1/products?type=variation&per_page=100&page=26&orderby=id&order=asc — SKIPPED this cycle",
+      "skipSince": "2026-12-29T19:45:34.931Z"
+    },
+    {
+      "key": "ecosmetics",
+      "label": "eCosmetics",
+      "intervalMin": 60,
+      "domain": "ecosmetics.com",
+      "paused": "eCosmetics is down.",
+      "lastRun": "2026-11-11T14:25:47.220Z",
+      "lastError": "ecos simple page 1: status 404",
+      "lastErrorAt": "2026-11-13T01:39:17.492Z",
+      "lastSkip": null,
+      "skipSince": null
+    },
+    {
+      "key": "shop:venbafragrance.com",
+      "label": "Venba Fragrance",
+      "intervalMin": 5,
+      "domain": "venbafragrance.com",
+      "paused": "Venba Fragrance is down.",
+      "lastRun": null,
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSkip": null,
+      "skipSince": null
+    }
+  ],
+  "maintenance": null
+}
